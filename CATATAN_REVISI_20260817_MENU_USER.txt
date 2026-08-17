@@ -1,0 +1,37 @@
+REVISI 17 AGUSTUS 2026 - DAFTAR MENU PUBLIK
+
+Tujuan
+- Menampilkan hasil scraping menu GoFood kepada pengguna dari database lokal.
+- Menghindari request ulang ke GoFood setiap kali halaman user dibuka sehingga tidak memicu HTTP 429 / Too Many Requests.
+- Sumber URL GoFood di halaman admin tetap dipertahankan.
+
+Implementasi
+1. Route publik baru:
+   /daftar-menu -> User::menu
+
+2. Tampilan publik baru:
+   app/Views/user/menu_kafe.php
+   - pencarian nama menu
+   - filter kafe
+   - filter kategori menu
+   - filter harga maksimum
+   - pagination 24 item per halaman
+   - statistik jumlah menu, jumlah kafe, harga minimum dan maksimum
+
+3. Sumber data:
+   tabel cafe_menus
+   Data awal berasal dari database/data/menu_gofood.csv (1.192 menu / 20 kafe).
+
+4. Integrasi dashboard:
+   setiap kartu kafe memiliki tautan Lihat menu beserta jumlah menu yang tersedia.
+
+5. Integrasi hasil Dijkstra:
+   rekomendasi utama memiliki tombol Lihat daftar menu kafe dan langsung memfilter menu berdasarkan kode kafe.
+
+6. Database:
+   - Migration 2026-08-11-000002_AddCafeMenusPriceAndDigitalPayment.php sudah membuat tabel cafe_menus dan mengimpor menu_gofood.csv ketika tabel masih kosong.
+   - database/sql/gis_kafe_medan_timur.sql juga sudah berisi tabel dan data cafe_menus.
+   - database/sql/upgrade_menu_harga_pembayaran_20260811.sql tersedia untuk upgrade database lama.
+
+Catatan penting
+Halaman /daftar-menu tidak melakukan scraping atau request ke GoFood. Semua data menu dibaca dari MySQL melalui CafeMenuModel.

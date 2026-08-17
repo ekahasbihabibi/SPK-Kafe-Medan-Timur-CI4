@@ -1,0 +1,80 @@
+[
+  {
+    "code": "K1",
+    "name": "Golden Bells Vegetarian Cafe & Resto",
+    "category": "Vegetarian Cafe & Resto",
+    "address": "Jl. Gunung Krakatau No.103CD, Glugur Darat I, Kec. Medan Timur, Medan",
+    "rating": 4.9,
+    "review_count": 50,
+    "review_summary": "Tempat nyaman, pelayanan ramah.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.6153161,
+    "longitude": 98.6803650,
+    "is_published": true
+  },
+  {
+    "code": "K2",
+    "name": "Restaurant Roda Baru",
+    "category": "Restaurant",
+    "address": "Jl. Gunung Krakatau No.205, Medan Timur, Medan",
+    "rating": 4.7,
+    "review_count": 15,
+    "review_summary": "Kopi enak, tempat cocok untuk mengerjakan tugas.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.6233000,
+    "longitude": 98.6811500,
+    "is_published": true
+  },
+  {
+    "code": "K3",
+    "name": "Natto Milk",
+    "category": "Beverage",
+    "address": "Jalan Gaharu No.K80 (sebelum Simpang Karantina), Kampung Durian, Medan Timur 20235",
+    "rating": 3.9,
+    "review_count": 7,
+    "review_summary": "Kualitas susu bagus, tempat bersih, dan parkir tertata rapi.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.6096650,
+    "longitude": 98.6769700,
+    "is_published": true
+  },
+  {
+    "code": "K4",
+    "name": "Sikologi Kopi",
+    "category": "Coffee Shop",
+    "address": "Jl. Mandor No.26, Pulo Brayan Darat I, Kec. Medan Timur, Kota Medan, Sumatera Utara 20236",
+    "rating": 4.6,
+    "review_count": 3,
+    "review_summary": "Kopinya pas; menu favorit berdasarkan ringkasan observasi adalah Kopi Senada.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.6209580,
+    "longitude": 98.6797550,
+    "is_published": true
+  },
+  {
+    "code": "K5",
+    "name": "Winola Cafe, Winola",
+    "category": "Cafe",
+    "address": "Jl. Perintis Kemerdekaan No.22A, Medan",
+    "rating": 4.3,
+    "review_count": 5,
+    "review_summary": "Mantap banget, kualitas standar.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.5983730,
+    "longitude": 98.6824990,
+    "is_published": true
+  },
+  {
+    "code": "K6",
+    "name": "JC Vegetarian Food & Coffee",
+    "category": "Vegetarian Cafe",
+    "address": "Jl. Mustafa No.33 C, Pulo Brayan Darat I",
+    "rating": 4.9,
+    "review_count": 53,
+    "review_summary": "Parkir luas, makanan dan minuman bagus, serta harga terjangkau.",
+    "review_source": "Observasi Gojek/GoFood",
+    "latitude": 3.6222900,
+    "longitude": 98.6781320,
+    "is_published": true
+  }
+]

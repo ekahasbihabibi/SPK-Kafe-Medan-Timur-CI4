@@ -1,0 +1,182 @@
+[
+  {
+    "kode_kafe": "K01",
+    "nama_kafe": "Golden Bells Vegetarian Cafe & Resto, Medan",
+    "jenis_usaha": "Restoran",
+    "dasar_harga": "Makanan utama",
+    "harga_representatif": 27000,
+    "menu_dasar": "Nasi Padang (Biasa); Nasi Sayur",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/golden-bells-vegetarian-cafe-resto-medan-023f8bf0-1154-458b-acb4-c47b896bcb36"
+  },
+  {
+    "kode_kafe": "K02",
+    "nama_kafe": "Restaurant Roda Baru, Medan Timur",
+    "jenis_usaha": "Restoran",
+    "dasar_harga": "Makanan utama",
+    "harga_representatif": 13000,
+    "menu_dasar": "Nasi Bungkus Sayur",
+    "url_gofood": "https://gofood.co.id/en/medan/restaurant/restaurant-roda-baru-medan-timur-df803278-fd1f-476a-9c4c-c0251e1edd40"
+  },
+  {
+    "kode_kafe": "K03",
+    "nama_kafe": "Natto Milk, Medan Timur",
+    "jenis_usaha": "Beverage",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 34000,
+    "menu_dasar": "Almond Milk Original 250 ML",
+    "url_gofood": "https://gofood.co.id/en/medan/restaurant/natto-milk-medan-timur-6e958820-6e2e-48c1-833c-ddd737786c3b"
+  },
+  {
+    "kode_kafe": "K04",
+    "nama_kafe": "Sikologi Kopi, Medan Timur/Pulo Brayan Darat",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 28000,
+    "menu_dasar": "Sanger Dingin",
+    "url_gofood": "https://gofood.co.id/en/medan/restaurant/sikologi-kopi-medan-timur-pulo-brayan-darat-57183912-ad9f-4fc6-9f77-e7847f3b35b8"
+  },
+  {
+    "kode_kafe": "K05",
+    "nama_kafe": "Winola Cafe, Winola",
+    "jenis_usaha": "Kafe",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 25000,
+    "menu_dasar": "Grape Fruit Tea; Lime Tea Iced/Hot; Vanilla Tea",
+    "url_gofood": "https://gofood.co.id/en/medan/restaurant/winola-cafe-winola-aa3f3760-c6d3-410a-9754-778d5dde7d08"
+  },
+  {
+    "kode_kafe": "K06",
+    "nama_kafe": "JC Vegetarian Food, Mustafa",
+    "jenis_usaha": "Restoran",
+    "dasar_harga": "Makanan utama",
+    "harga_representatif": 30000,
+    "menu_dasar": "Lontong Sayur",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/jc-vegetarian-food-mustafa-fb389073-182b-4d56-a8f1-b9066e1faa8d"
+  },
+  {
+    "kode_kafe": "K07",
+    "nama_kafe": "Rumah Ide Coffee",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 10000,
+    "menu_dasar": "Espresso; Teh Manis; Teh Tawar",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/rumah-ide-coffee-8f8e7367-b340-48a0-912c-2355db0c3bf5"
+  },
+  {
+    "kode_kafe": "K08",
+    "nama_kafe": "Haruka Coffee And Eatery",
+    "jenis_usaha": "Kafe / Eatery",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 9000,
+    "menu_dasar": "Hot Tea; Ice Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/haruka-coffee-and-eatery-bb916c52-f2bb-42e2-a9f1-4091c291ec80"
+  },
+  {
+    "kode_kafe": "K09",
+    "nama_kafe": "Deka Coffee, Kecamatan Medan Timur",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 18000,
+    "menu_dasar": "Americano; Long Black",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/deka-coffee-kecamatan-medan-timur-a4589d53-4e50-44f1-bb68-c624ef5ee61b"
+  },
+  {
+    "kode_kafe": "K10",
+    "nama_kafe": "TOMORO COFFEE, UMSU Medan",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 17000,
+    "menu_dasar": "Pink Pop Lemonade",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/tomoro-coffee-umsu-medan-a79b7a02-47a8-4a74-a617-5dbe1a0ee3f6"
+  },
+  {
+    "kode_kafe": "K11",
+    "nama_kafe": "Soragia Coffee, Pulo Brayan Darat II",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 27000,
+    "menu_dasar": "Lemon Tea; Long Black; Sanger Espresso",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/soragia-coffee-pulo-brayan-darat-ii-4fb4f1b4-6a18-4036-9831-8756f2cfcc7f"
+  },
+  {
+    "kode_kafe": "K12",
+    "nama_kafe": "GM Coffee, Medan Timur, Glugur Darat II",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 14000,
+    "menu_dasar": "Americano; Teh Hijau",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/gm-coffee-medan-timur-glugur-darat-ii-c098d5ae-5f13-44a9-8112-1d3075afcd74"
+  },
+  {
+    "kode_kafe": "K13",
+    "nama_kafe": "Kopi Kenangan, Ruko Glugur Darat UMSU",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 19000,
+    "menu_dasar": "Lemon Black Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/kopi-kenangan-ruko-glugur-darat-umsu-1baed030-152a-48ee-850c-4ed19b623ba9"
+  },
+  {
+    "kode_kafe": "K14",
+    "nama_kafe": "Coffuel, Gaharu",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 12000,
+    "menu_dasar": "Solo Espresso",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/coffuel-gaharu-2e72d58d-ad88-4450-b07c-a19f3f736c54"
+  },
+  {
+    "kode_kafe": "K15",
+    "nama_kafe": "My Kroket X Morganbrew Specialty Coffee, Medan Timur/Gang Buntu",
+    "jenis_usaha": "Kafe / Hybrid",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 37500,
+    "menu_dasar": "Ice Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/my-kroket-x-morganbrew-specialty-coffee-medan-timur-gang-buntu-f11d733a-3368-4afa-9e2c-18138d0ce5a1"
+  },
+  {
+    "kode_kafe": "K16",
+    "nama_kafe": "The Shinjo Coffee, Jl. Sutomo Jalan Buntu No. 27",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 18000,
+    "menu_dasar": "Jasmine Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/the-shinjo-coffee-jl-sutomo-jalan-buntu-no-27-14f591fd-bd05-44e7-b048-2c11d3b81510"
+  },
+  {
+    "kode_kafe": "K17",
+    "nama_kafe": "GO COFFEE, Medan Timur, Glugur Darat II",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 18750,
+    "menu_dasar": "Americano",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/go-coffee-medan-timur-glugur-darat-ii-02c8ad91-fed5-444a-b034-f5fd8f41898f"
+  },
+  {
+    "kode_kafe": "K18",
+    "nama_kafe": "Lusica",
+    "jenis_usaha": "Beverage / Kafe",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 20000,
+    "menu_dasar": "Lemon Tea; Lychee Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/lusica-a483c695-b85e-44fd-b98b-23c093bd65d9"
+  },
+  {
+    "kode_kafe": "K19",
+    "nama_kafe": "Kopi Kita-Kita, Medan Timur",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 10000,
+    "menu_dasar": "Teh Hijau",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/kopi-kita-kita-medan-timur-293981d0-d10f-4eec-98a0-05f482ead5f5"
+  },
+  {
+    "kode_kafe": "K20",
+    "nama_kafe": "MAGNET KOPI, Medan Timur, Glugur Darat",
+    "jenis_usaha": "Coffee Shop",
+    "dasar_harga": "Minuman siap konsumsi",
+    "harga_representatif": 10000,
+    "menu_dasar": "Ice Tea",
+    "url_gofood": "https://gofood.co.id/medan/restaurant/magnet-kopi-medan-timur-glugur-darat-352c5684-1100-4f88-bab4-8f42f3b031c1"
+  }
+]

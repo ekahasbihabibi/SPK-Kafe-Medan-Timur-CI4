@@ -1,0 +1,20 @@
+REVISI 17 AGUSTUS 2026 - REKOMENDASI MENU TERMURAH PER KAFE
+
+Perubahan:
+1. Setiap kode kafe K1-K20 mengambil rekomendasi menu termurah dari tabel cafe_menus.
+2. Item non-konsumsi/aksesoris yang jelas (contoh kartu ucapan, merchandise, packaging) tidak diprioritaskan sebagai rekomendasi.
+3. Kategori tambahan/additional/topping dan item kondimen yang jelas tidak diprioritaskan jika tersedia menu lain.
+4. Dashboard user menampilkan nama + harga rekomendasi termurah langsung pada setiap kartu kafe.
+5. Halaman /daftar-menu jika difilter cafe_code menampilkan rekomendasi termurah di bagian atas.
+6. Daftar menu diurutkan berdasarkan harga termurah terlebih dahulu dalam setiap kafe.
+7. Hasil Dijkstra menampilkan rekomendasi menu termurah dari kafe pemenang.
+8. Daftar alternatif Dijkstra dan popup marker kafe juga menampilkan menu termurah bila tersedia.
+9. Data tetap dibaca dari database lokal hasil scraping; tidak ada request GoFood dari halaman user.
+
+Contoh dari dataset saat revisi:
+- K1: Nasi Putih - Rp12.000
+- K2: Telur Bulat - Rp8.000
+- K3: Almond Milk Original 250 ML - Rp34.000
+- K4: Sanger Dingin - Rp28.000
+
+Tidak ada perubahan skema database pada revisi ini.

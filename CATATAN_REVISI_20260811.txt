@@ -1,0 +1,48 @@
+REVISI 11 AGUSTUS 2026
+
+1. Navigasi admin baru: MENU KAFE
+   - berisi 1.192 menu hasil scraping GoFood K1-K20
+   - cari/filter per kafe dan kategori
+   - tambah/edit/hapus menu
+   - menampilkan harga dan URL sumber GoFood
+
+2. DATA KAFE
+   - tambah Harga Representatif
+   - tambah Dasar Harga
+   - tambah Menu Dasar Harga
+   - tambah URL Sumber Harga
+   - tambah Pembayaran Digital
+       1 = tersedia
+       0 = tidak tersedia
+       kosong/NULL = belum diverifikasi
+   - tambah Sumber Verifikasi Pembayaran Digital
+
+3. DASHBOARD ADMIN
+   - statistik Menu GoFood
+   - klasifikasi usaha
+   - statistik pembayaran digital model tersedia/tidak tersedia/belum diverifikasi
+
+4. WEBSITE PUBLIK / REKOMENDASI
+   Filter sekarang:
+   - Rating minimum
+   - Harga maksimum
+   - Pembayaran digital
+   - Kategori
+
+   Jumlah ulasan tidak lagi dipakai sebagai filter rekomendasi.
+   Dijkstra tetap menghitung jarak/rute terpendek.
+
+5. DATA HARGA REPRESENTATIF
+   - restoran: makanan utama termurah
+   - kafe/coffee shop/beverage: minuman siap konsumsi termurah
+
+6. DATABASE EXISTING
+   Disarankan jalankan:
+      composer install
+      php spark migrate
+
+   Atau impor:
+      database/sql/upgrade_menu_harga_pembayaran_20260811.sql
+
+PENTING:
+Status pembayaran digital tidak diisi otomatis menjadi 1/0 karena harus berdasarkan observasi atau sumber resmi merchant.
